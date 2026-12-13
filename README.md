@@ -124,3 +124,4 @@ Yes, when the **Statement separator** setting is configured, Squirrel SQL splits
 Squirrel SQL is an open source project distributed under the LGPL. Java and JDBC are trademarks of Oracle. All other database product names and driver names belong to their respective owners.
 
 <!-- m:3a838a95a4 -->
+
